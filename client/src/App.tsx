@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ChangeEvent } from "react";
+import { Cog as SettingsIcon } from "lucide-react";
 import type {
   ChatMessage,
   GameState,
@@ -2312,7 +2313,9 @@ export default function App() {
             <div className="status-identity">
               <span className="status-name">{playerName}</span>
               <button className="icon-button" onClick={handleOpenSettings} aria-label="Open settings">
-                ⚙
+                <span aria-hidden="true">
+                  <SettingsIcon size={18} strokeWidth={2.5} />
+                </span>
               </button>
             </div>
             <div className="status-connection">

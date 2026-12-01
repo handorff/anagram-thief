@@ -6,13 +6,13 @@
     "dev": "tsx watch src/index.ts",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/server/src/index.js",
-    "test": "NODE_ENV=test node --test --loader tsx src/wordForms.test.ts src/practice.test.ts src/practiceShare.test.ts src/practiceTimer.test.ts src/preSteal.test.ts src/spectate.test.ts src/replay.test.ts src/replayAnalysis.test.ts"
+    "test": "NODE_ENV=test node --test --import tsx src/wordForms.test.ts src/practice.test.ts src/practiceShare.test.ts src/practiceTimer.test.ts src/preSteal.test.ts src/spectate.test.ts src/replay.test.ts src/replayAnalysis.test.ts"
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "natural": "^8.1.0",
-    "socket.io": "^4.7.5"
+    "express": "^4.22.3",
+    "natural": "^8.2.6",
+    "socket.io": "^4.8.4"
   },
   "devDependencies": {
     "@types/natural": "^6.0.1",

@@ -7,7 +7,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "NODE_ENV=test node --test --loader tsx replayFile.test.ts"
+    "test": "NODE_ENV=test node --test --import tsx replayFile.test.ts"
   },
   "devDependencies": {
     "@types/node": "^20.12.12",

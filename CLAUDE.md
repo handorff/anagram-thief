@@ -20,10 +20,10 @@ npm run test --workspace client
 npm run test --workspace shared
 
 # Run a single server test file
-NODE_ENV=test node --test --loader tsx server/src/practice.test.ts
+NODE_ENV=test node --test --import tsx server/src/practice.test.ts
 
 # Run a single shared test file
-NODE_ENV=test node --test --loader tsx shared/replayFile.test.ts
+NODE_ENV=test node --test --import tsx shared/replayFile.test.ts
 ```
 
 ## Architecture
@@ -48,9 +48,9 @@ NODE_ENV=test node --test --loader tsx shared/replayFile.test.ts
 
 ## Code Conventions
 
-- Node.js 22.12.0 (see `.nvmrc`)
+- Node.js 22.23.5 (see `.nvmrc`)
 - All workspaces use ES modules (`"type": "module"`)
 - TypeScript strict mode enabled in all workspaces
-- Tests use Node.js built-in `node:test` runner with `tsx` loader (no Jest/Vitest)
+- Tests use Node.js built-in `node:test` runner with `tsx` registered via `--import`
 - No linter or formatter configured
 - Game types are defined in `shared/types.ts`

@@ -311,6 +311,7 @@ h1, h2, h3 {
   display: flex;
   align-items: center;
   gap: 0.4rem;
+  min-width: 0;
 }
 
 .status-connection {
@@ -321,6 +322,7 @@ h1, h2, h3 {
 
 .status-name {
   font-size: 0.95rem;
+  min-width: 0;
 }
 
 .status-name-input {
@@ -358,6 +360,7 @@ h1, h2, h3 {
   justify-content: center;
   width: 26px;
   height: 26px;
+  flex: 0 0 auto;
   border-radius: 999px;
   border: none;
   background: var(--color-inset);
@@ -367,6 +370,20 @@ h1, h2, h3 {
 
 .icon-button:hover {
   background: var(--color-border);
+}
+
+.icon-button .lucide {
+  width: 16px;
+  height: 16px;
+  display: block;
+  stroke: currentColor;
+  fill: none;
+}
+
+.status-identity .icon-button .lucide {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.5;
 }
 
 /* ─── Dot indicator ─────────────────────────────────────────── */
@@ -718,6 +735,10 @@ label.row {
   gap: 0.75rem;
 }
 
+.practice-header-actions .icon-button {
+  flex: 0 0 auto;
+}
+
 .practice-share-action {
   display: inline-flex;
   align-items: center;
@@ -737,6 +758,13 @@ label.row {
   line-height: 1;
   background: var(--color-danger);
   color: #ffffff;
+}
+
+.practice-exit-icon-button .lucide,
+.practice-share-choice-close .lucide {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.5;
 }
 
 .practice-exit-icon-button:hover {

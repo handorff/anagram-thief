@@ -5,6 +5,12 @@ import {
   type RefObject,
   type SetStateAction
 } from "react";
+import {
+  AlertCircle,
+  CircleX as XIcon,
+  Check,
+  Share2
+} from "lucide-react";
 import type {
   PracticeModeState,
   PracticeResult,
@@ -161,10 +167,10 @@ export function PracticeView({
                 >
                   <span aria-hidden="true">
                     {!isResultPhase && practiceShareStatus === "copied"
-                      ? "✓"
+                      ? <Check size={16} />
                       : !isResultPhase && practiceShareStatus === "failed"
-                        ? "!"
-                        : "↗"}
+                        ? <AlertCircle size={16} />
+                        : <Share2 size={16} />}
                   </span>
                 </button>
               </div>
@@ -176,7 +182,9 @@ export function PracticeView({
               aria-label="Exit puzzle mode"
               title="Exit puzzle mode"
             >
-              <span aria-hidden="true">✕</span>
+              <span aria-hidden="true">
+                <XIcon size={18} strokeWidth={2.5} />
+              </span>
             </button>
           </div>
         </div>
@@ -437,7 +445,9 @@ export function PracticeView({
                 aria-label="Close share options"
                 title="Close"
               >
-                <span aria-hidden="true">✕</span>
+                <span aria-hidden="true">
+                  <XIcon size={18} strokeWidth={2.5} />
+                </span>
               </button>
             </div>
             <p className="muted">What do you want to share?</p>

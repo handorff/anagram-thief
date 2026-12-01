@@ -7,12 +7,13 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "NODE_ENV=test node --test --loader tsx $(find src -name '*.test.ts' -o -name '*.test.tsx')"
+    "test": "NODE_ENV=test node --test --import tsx $(find src -name '*.test.ts' -o -name '*.test.tsx')"
   },
   "dependencies": {
+    "lucide-react": "^0.564.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "socket.io-client": "^4.7.5"
+    "socket.io-client": "^4.8.4"
   },
   "devDependencies": {
     "@types/react": "^18.2.79",
@@ -21,6 +22,6 @@
     "agentation": "^2.2.0",
     "tsx": "^4.7.1",
     "typescript": "^5.3.3",
-    "vite": "^5.4.8"
+    "vite": "^6.4.6"
   }
 }
